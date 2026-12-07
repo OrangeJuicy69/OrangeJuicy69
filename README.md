@@ -113,6 +113,19 @@ orange_juicy@ldev-juicy ~ %
 
 <br>
 
+## [ FUTURE PROJECTS IDEAS ]
+| IDEAS | Description |
+| :--- | :--- |
+| [**LIGHTBALL**](https://github.com/OrangeJuicy69/Lightball) | LightBalls gonna be a note-taking app for work and personal projects, for moving files from one place to another, and for tracking my progress.  |
+| [**PERSONAL FOREST (VRC WORLD)**](https://github.com/OrangeJuicy69) | I want to make a dark, lofi and forst map in VRC (Repo with infos soon) |
+| [**PORTFOLIO**](https://github.com/OrangeJuicy69) | I want to make 2 Portfolio Websites for my Game Stats (Game Projects, Game Stats, Blender Stuff, Linux Stuff) and a Work Portfolio |
+| [**CONFIG FILES**](https://github.com/OrangeJuicy69) | I want to make a Repo whit all my Config Files for things like my Terminal, Windows Settings, Linux Config Stuff and some other things  |
+
+
+
+
+  
+<br>
 ## [ CONTACT ]
 
 
